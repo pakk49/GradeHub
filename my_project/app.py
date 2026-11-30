@@ -1,6 +1,7 @@
 from flask import Flask, render_template,url_for
 
-app = Flask(__name__, template_folder='.', static_folder='.', static_url_path='')
+app = Flask(__name__)
+
 @app.route("/")
 def home():
     """ page home """
